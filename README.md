@@ -1,3 +1,5 @@
+- Made with Claude -
+
 # Disk Health Monitor
 
 A panel icon for Cinnamon (and other desktops with a system tray) showing the
