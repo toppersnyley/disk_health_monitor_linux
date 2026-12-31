@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Disk Health Monitor
+Comment=Show disk health, temperature and errors in the panel
+Exec=/usr/local/bin/disk-health-tray
+Icon=/usr/local/lib/disk-health-monitor/icons/disk-ok.svg
+Categories=System;Monitor;

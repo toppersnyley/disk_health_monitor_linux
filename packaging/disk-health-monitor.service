@@ -1,0 +1,19 @@
+[Unit]
+Description=Disk health monitor (SMART and kernel I/O errors)
+
+[Service]
+ExecStart=/usr/local/bin/disk-health-collector
+Restart=on-failure
+RestartSec=30
+Nice=10
+RuntimeDirectory=disk-health-monitor
+StateDirectory=disk-health-monitor
+CapabilityBoundingSet=CAP_SYS_RAWIO CAP_SYS_ADMIN CAP_SYSLOG
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateNetwork=yes
+
+[Install]
+WantedBy=multi-user.target

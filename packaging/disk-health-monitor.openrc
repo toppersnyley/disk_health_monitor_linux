@@ -1,0 +1,5 @@
+#!/sbin/openrc-run
+description="Disk health monitor (SMART and kernel I/O errors)"
+command="/usr/local/bin/disk-health-collector"
+command_background=true
+pidfile="/run/disk-health-monitor.pid"
